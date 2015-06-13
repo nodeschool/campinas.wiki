@@ -6,3 +6,8 @@ Links para alguns artigos interessantes para você aprender a escrever testes e 
 * http://visionmedia.github.io/expresso/
 * https://github.com/joyent/node/wiki/modules#testing
 * https://www.joyent.com/blog/risingstack-writing-testable-apis-the-basics
+
+Entenda o que é Behaviour Driven Development:
+
+* http://programmers.stackexchange.com/questions/135218/what-is-the-difference-between-writing-test-cases-for-bdd-and-tdd
+* http://codeutopia.net/blog/2015/03/01/unit-testing-tdd-and-bdd/
