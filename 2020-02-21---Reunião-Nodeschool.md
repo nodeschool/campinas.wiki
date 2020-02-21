@@ -10,6 +10,10 @@ Itens abordados na reunião anterior:
      - https://discordapp.com/
      - https://m.twitch.tv/
      - https://www.youtube.com/live_dashboard_splash
+   -Idéias de datas: (evento online)
+     - 26/2
+     - 28/2
+     - 29/2
  - Senhas das contas sociais Twitter e Youtube (Pendente)
  - Local para o evento, alguns anotados:
     - Movile
@@ -23,10 +27,6 @@ Itens abordados na reunião anterior:
 
 Tópicos:
  - Organização de eventos online do Nodeschool
-	   -Idéias de datas: (evento online)
-		- 26/2
-		- 28/2
-		- 29/2
  - Dia do Nodeschool: (em conversa com Gabriel do Campinas Front-End) - Ele ta pensando em fazer meetup na semana antes do front in campinas - para fazer um JS week
        - Vai ser la pro meio do ano, entao tem mais do que tempo
        - (e podemos ir organiando outros eventos durante o dia.)
@@ -41,5 +41,10 @@ Possíveis palestrantes:
 
 Issues Recentes:
  - Reuniao de organização da comunidade - https://github.com/nodeschool/campinas/issues/45
+    - Atacar a escolha de uma ferramenta para live público online:
+       - Algumas opções:
+         - https://discordapp.com/
+         - https://m.twitch.tv/
+         - https://www.youtube.com/live_dashboard_splash
  - Alcance da comunidade NodeSchool Campinas 🧠 - https://github.com/nodeschool/campinas/issues/53
  - Eventos online - https://github.com/nodeschool/campinas/issues/54
