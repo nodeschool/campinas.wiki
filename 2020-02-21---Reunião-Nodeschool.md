@@ -27,7 +27,7 @@ Itens abordados na reunião anterior:
 
 Tópicos:
  - Organização de eventos online do Nodeschool
-    - Atacar a escolha de uma ferramenta para live público online:
+    - Atacar a escolha de uma ferramenta para live público online (https://github.com/nodeschool/campinas/issues/54):
        - Algumas opções:
          - https://discordapp.com/
          - https://m.twitch.tv/
