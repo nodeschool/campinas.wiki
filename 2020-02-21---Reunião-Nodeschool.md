@@ -46,5 +46,8 @@ Issues Recentes:
          - https://discordapp.com/
          - https://m.twitch.tv/
          - https://www.youtube.com/live_dashboard_splash
+       - Formato do evento online:
+         - Sempre tem que ter alguém acompanhando os comentários e informando as perguntas que fazem
+         - 
  - Alcance da comunidade NodeSchool Campinas 🧠 - https://github.com/nodeschool/campinas/issues/53
  - Eventos online - https://github.com/nodeschool/campinas/issues/54
