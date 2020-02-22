@@ -34,6 +34,8 @@ Tópicos:
          - https://www.youtube.com/live_dashboard_splash
        - Formato do evento online:
          - Sempre tem que ter alguém acompanhando os comentários e informando as perguntas que fazem
+       - Tipo do evento do próximo evento online: Dojo dirigido Perin
+       - Dia previsto para o evento online 17/03/2020
  - Dia do Nodeschool: (em conversa com Gabriel do Campinas Front-End) - Ele ta pensando em fazer meetup na semana antes do front in campinas - para fazer um JS week
        - Vai ser la pro meio do ano, entao tem mais do que tempo
        - (e podemos ir organiando outros eventos durante o dia.)
